@@ -1,0 +1,45 @@
+# T-shirt shop
+
+# T-shirt shop costs
+
+(12 * 5) + (3 * 12)
+(12 * 7) + (3 * 12)
+
+# Poster costs
+
+perimeter = (420 + 594) * 2
+0.10 * (perimeter)
+
+# Forgetting parenthesis
+
+# bad-perimeter = 420 + 594 * 2
+# 0.10 * bad-perimeter >>> results in error
+
+# String surprises
+
+"Designs for everyone!"
+
+"Designs for everyone!
+
+"Designs for everyone!"
+
+"red" + "blue"
+
+1 + "blue" # Needs to be with two numbers or two strings
+
+# Making a traffic light
+
+base = rectangle(40, 100, "solid", "black")
+green-circle = circle(15, "solid", "light green")
+yellow-circle = circle(15, "solid", "yellow")
+red-circle = circle(15, "solid", "red")
+
+yellow-green = above(yellow-circle, green-circle)
+red-yellow-green = above(red-circle, yellow-green)
+
+post = rectangle(15, 150, "solid", "grey")
+post-base = below(post, base)
+
+picture-frame = empty-scene(300, 300)
+place-image(red-yellow-green, 150, 76, place-image(post-base, 150, 150, picture-frame))
+
